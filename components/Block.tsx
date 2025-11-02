@@ -1,6 +1,10 @@
+"use client";
+
+import dynamic from "next/dynamic";
 import React from "react";
-import { Foo } from "./Foo";
-import { Bar } from "./Bar";
+
+const Foo = dynamic(() => import("./Foo").then((mod) => mod.Foo));
+const Bar = dynamic(() => import("./Bar").then((mod) => mod.Bar));
 
 export interface BlockProps {
   block: string;

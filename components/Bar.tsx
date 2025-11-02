@@ -1,3 +1,11 @@
+"use client";
+
 export const Bar = () => {
-  return <section>This is bar.</section>;
+  const onClick = () => console.log("Hello from Bar");
+
+  return (
+    <section>
+      This is bar. <button onClick={onClick}>Click me</button>
+    </section>
+  );
 };
